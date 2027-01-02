@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "video": {
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "codec": "h264",
+  "lufs": -14
+ },
+ "palette": {
+  "ink": "#2c1a27",
+  "skin": "#fbf7f4",
+  "skinShade": "#cdbfc9",
+  "white": "#ffffff",
+  "captionStroke": "#000000",
+  "inkAlt": [
+   "#361e23",
+   "#3b211a"
+  ]
+ },
+ "character": {
+  "headWidthPx": 300,
+  "headHeight": 0.98,
+  "torsoHeight": 0.9,
+  "torsoWidth": 0.74,
+  "legs": 1.26,
+  "arm": 0.92,
+  "armRange": [
+   0.82,
+   1.15
+  ],
+  "outline": 0.05,
+  "limb": 0.06,
+  "tolerance": 0.1,
+  "maxStillFrames": 12,
+  "gesture": {
+   "anticipate": 5,
+   "action": 7,
+   "settle": 6
+  }
+ },
+ "camera": {
+  "fov": 38,
+  "minMoveFrames": 16,
+  "maxTurnDegPerFrame": 2,
+  "driftUnits": 0.06
+ },
+ "captions": {
+  "font": "Libre Franklin",
+  "weight": 900,
+  "fontSizePx": 74,
+  "strokePx": 14,
+  "yPercent": 70,
+  "maxWords": 3
+ },
+ "pacing": {
+  "avgShotSeconds": 3.6,
+  "newThingEverySeconds": 2.5,
+  "wordsPerSecond": [
+   3.3,
+   4.1
+  ],
+  "transition": "travel or fade",
+  "fadeFrames": 8,
+  "hardCutsPerShort": 1,
+  "movingThingsPerSet": 15
+ },
+ "qc": {
+  "maxNearWhiteFraction": 0.35,
+  "musicBelowVoiceLU": 30
+ },
+ "SCALE_LOCK": {
+  "frame": [
+   1080,
+   1920
+  ],
+  "bodyHeightW": 3.14,
+  "tolerance": 0.1,
+  "headUnits": 1.0,
+  "presets": {
+   "hero": {
+    "targetW": 340,
+    "rangeW": [
+     300,
+     375
+    ]
+   },
+   "medium": {
+    "targetW": 240,
+    "rangeW": [
+     206,
+     278
+    ]
+   },
+   "wide": {
+    "targetW": 128,
+    "rangeW": [
+     80,
+     177
+    ],
+    "bodyHeightFraction": [
+     0.13,
+     0.29
+    ]
+   }
+  }
+ }
+}

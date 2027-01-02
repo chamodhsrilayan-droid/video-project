@@ -1,0 +1,158 @@
+{
+ "characters": [
+  {
+   "id": "diver",
+   "role": "lead",
+   "head": {
+    "blush": false
+   },
+   "hair": {
+    "type": "curly",
+    "colors": [
+     "#96603a",
+     "#5e361f",
+     "#32190f"
+    ]
+   },
+   "outfit": {
+    "type": "hoodie",
+    "colors": [
+     "#ffa142",
+     "#e9731c",
+     "#a8460f"
+    ],
+    "accent": "#f7f1e4",
+    "deepCreases": true
+   }
+  },
+  {
+   "id": "rich_miner",
+   "role": "buyer",
+   "hair": {
+    "type": "sidepart",
+    "colors": [
+     "#6b4636",
+     "#3d261d",
+     "#20120d"
+    ]
+   },
+   "hat": {
+    "type": "tophat",
+    "colors": [
+     "#ffffff",
+     "#efe9dc",
+     "#bdb2a2"
+    ],
+    "accent": "#231a1e"
+   },
+   "outfit": {
+    "type": "suit",
+    "colors": [
+     "#ffffff",
+     "#ece8df",
+     "#b9b1a5"
+    ],
+    "accent": "#2c1a27",
+    "doubleBreasted": true
+   },
+   "extras": {
+    "moustache": true
+   },
+   "props": [
+    "rose"
+   ]
+  },
+  {
+   "id": "pirate",
+   "role": "rival",
+   "hat": {
+    "type": "bandana",
+    "colors": [
+     "#ff6b52",
+     "#d9362b",
+     "#8e1d1d"
+    ],
+    "accent": "#fff6e6"
+   },
+   "outfit": {
+    "type": "striped",
+    "colors": [
+     "#ffffff",
+     "#f2ebe0",
+     "#c3b8aa"
+    ],
+    "accent": "#d23a2e"
+   }
+  },
+  {
+   "id": "officer",
+   "role": "authority",
+   "hair": {
+    "type": "sidepart",
+    "colors": [
+     "#8a5a38",
+     "#55331f",
+     "#2c180e"
+    ]
+   },
+   "hat": {
+    "type": "peaked",
+    "colors": [
+     "#ffffff",
+     "#f1f0ea",
+     "#b9bdc4"
+    ],
+    "accent": "#f2c14e",
+    "brim": [
+     "#4a4048",
+     "#231a1e",
+     "#120c10"
+    ]
+   },
+   "outfit": {
+    "type": "hivis",
+    "colors": [
+     "#f2ff63",
+     "#cbe524",
+     "#8a9c12"
+    ],
+    "pants": "#2a2630"
+   },
+   "props": []
+  }
+ ],
+ "presets": [
+  {
+   "id": "officer_navy",
+   "role": "authority",
+   "hair": {
+    "type": "sidepart",
+    "colors": [
+     "#4a3c38",
+     "#251b1a",
+     "#120c0c"
+    ]
+   },
+   "hat": {
+    "type": "peaked",
+    "colors": [
+     "#4467b0",
+     "#263f7d",
+     "#142250"
+    ],
+    "accent": "#f2c14e"
+   },
+   "outfit": {
+    "type": "uniform",
+    "colors": [
+     "#4a6cb8",
+     "#2b4686",
+     "#172a58"
+    ]
+   },
+   "props": [
+    "badge"
+   ]
+  }
+ ]
+}
