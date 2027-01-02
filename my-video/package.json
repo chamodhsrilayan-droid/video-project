@@ -39,6 +39,8 @@
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
+    "check:camera": "tsx cartoon-shorts-kit/checkers/check-camera.ts",
+"check:scale": "python3 cartoon-shorts-kit/checkers/check_scale.py"
   },
   "allowScripts": {
     "esbuild": false
